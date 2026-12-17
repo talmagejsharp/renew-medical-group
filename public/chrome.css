@@ -1,0 +1,421 @@
+.renew-skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+  color: #26567b;
+  padding: 0.75rem 1rem;
+}
+.renew-skip:focus {
+  left: 1rem;
+  top: 1rem;
+}
+.renew-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 30;
+  color: #fff;
+  font-family: inherit;
+}
+.renew-header a,
+.renew-header button {
+  color: inherit;
+}
+.renew-topbar {
+  height: 39px;
+  background: #26567b;
+}
+.renew-topbar__inner {
+  width: min(1200px, calc(100% - 48px));
+  height: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.renew-topbar__inner a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.renew-topbar__inner svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.renew-navrow {
+  width: min(1002px, calc(100% - 48px));
+  height: 145px;
+  margin: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  position: relative;
+}
+.renew-logo {
+  display: block;
+  width: 80px;
+  height: auto;
+  overflow: hidden;
+  margin-top: 18px;
+  flex: none;
+}
+.renew-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.renew-primary-nav {
+  align-self: stretch;
+  display: flex;
+  align-items: stretch;
+}
+.renew-nav-list {
+  list-style: none;
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+.renew-nav-list > li {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.renew-nav-list > li > a,
+.renew-nav-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  text-decoration: none;
+  padding: 18px 10px;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.renew-nav-trigger svg {
+  width: 13px;
+  height: 13px;
+  transition: transform 0.2s;
+}
+.renew-has-menu.is-open > .renew-nav-trigger svg {
+  transform: rotate(180deg);
+}
+.renew-submenu {
+  position: absolute;
+  top: calc(100% - 15px);
+  left: 0;
+  display: none;
+  min-width: 270px;
+  margin: 0;
+  padding: 12px 0;
+  list-style: none;
+  background: #fff;
+  color: #26567b;
+  box-shadow: 0 12px 32px #10263830;
+  border-radius: 2px;
+}
+.renew-has-menu:hover > .renew-submenu,
+.renew-has-menu.is-open > .renew-submenu {
+  display: block;
+}
+.renew-submenu a {
+  display: block;
+  color: #26567b;
+  text-decoration: none;
+  padding: 11px 19px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.renew-submenu a:hover,
+.renew-submenu a:focus-visible {
+  background: #edf3f7;
+  color: #173a59;
+}
+.renew-menu-toggle {
+  display: none;
+}
+.renew-footer {
+  position: relative;
+  background: #1e486b;
+  color: #fff;
+  padding: 74px max(24px, calc((100% - 1200px) / 2)) 0;
+  font-family: inherit;
+}
+.renew-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+.renew-footer a:hover,
+.renew-footer a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.renew-footer__main {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr 0.9fr 0.9fr;
+  gap: 56px;
+  padding-bottom: 58px;
+}
+.renew-footer__brand {
+  max-width: 365px;
+}
+.renew-footer__logo {
+  display: block;
+  width: 95px;
+  height: auto;
+  overflow: hidden;
+  margin: 0 0 22px;
+}
+.renew-footer__logo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.renew-footer__brand p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  color: #e5edf3;
+}
+.renew-socials {
+  display: flex;
+  gap: 13px;
+  margin-top: 23px;
+}
+.renew-socials a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #ffffff7a;
+  border-radius: 50%;
+}
+.renew-socials svg {
+  width: 18px;
+  height: 18px;
+}
+.renew-footer__col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.renew-footer__col h2 {
+  font-size: 15px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+.renew-footer__bottom {
+  border-top: 1px solid #ffffff42;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  padding: 22px 0 25px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #dbe6ee;
+}
+.renew-footer__bottom p {
+  margin: 0;
+}
+.renew-footer__bottom nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.renew-backtop {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  background: #fff;
+  color: #26567b !important;
+  border-radius: 2px;
+}
+.renew-backtop svg {
+  width: 20px;
+  height: 20px;
+}
+@media (max-width: 767px) {
+  .renew-topbar {
+    height: 39px;
+  }
+  .renew-topbar__inner {
+    width: calc(100% - 32px);
+    justify-content: flex-start;
+    gap: 0;
+    font-size: 12px;
+  }
+  .renew-topbar__inner a:first-child {
+    gap: 8px;
+  }
+  .renew-topbar__inner a:nth-child(2) {
+    display: none;
+  }
+  .renew-navrow {
+    height: auto;
+    width: calc(100% - 32px);
+    min-height: 84px;
+    align-items: flex-start;
+  }
+  .renew-logo {
+    width: 48px;
+    height: auto;
+    margin-top: 8px;
+  }
+  .renew-menu-toggle {
+    margin: 18px 0 0 auto;
+    padding: 7px 0 7px 12px;
+    border: 0;
+    background: none;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .renew-menu-toggle__icon {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 18px;
+  }
+  .renew-menu-toggle__icon i {
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+    transition:
+      transform 0.2s,
+      opacity 0.2s;
+  }
+  .renew-menu-toggle[aria-expanded="true"] .renew-menu-toggle__icon i:first-child {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .renew-menu-toggle[aria-expanded="true"] .renew-menu-toggle__icon i:nth-child(2) {
+    opacity: 0;
+  }
+  .renew-menu-toggle[aria-expanded="true"] .renew-menu-toggle__icon i:last-child {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+  .renew-primary-nav {
+    display: none;
+    position: absolute;
+    left: -16px;
+    right: -16px;
+    top: 84px;
+    background: #fff;
+    color: #26567b;
+    box-shadow: 0 12px 25px #10263830;
+  }
+  .renew-primary-nav.is-open {
+    display: block;
+  }
+  .renew-nav-list {
+    display: block;
+    padding: 9px 20px 16px;
+  }
+  .renew-nav-list > li {
+    display: block;
+    border-bottom: 1px solid #e1e8ed;
+  }
+  .renew-nav-list > li > a,
+  .renew-nav-trigger {
+    width: 100%;
+    justify-content: space-between;
+    padding: 14px 4px;
+    font-size: 15px;
+    color: #26567b;
+  }
+  .renew-submenu {
+    position: static;
+    box-shadow: none;
+    min-width: 0;
+    padding: 0 0 9px 12px;
+    border-radius: 0;
+  }
+  .renew-submenu a {
+    padding: 10px 12px;
+  }
+  .renew-has-menu:hover > .renew-submenu {
+    display: none;
+  }
+  .renew-has-menu.is-open > .renew-submenu {
+    display: block;
+  }
+  .renew-footer {
+    padding: 52px 24px 0;
+  }
+  .renew-footer__main {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-bottom: 38px;
+  }
+  .renew-footer__brand {
+    max-width: unset;
+  }
+  .renew-footer__logo {
+    width: 78px;
+    height: auto;
+    margin-bottom: 16px;
+  }
+  .renew-footer__col {
+    gap: 9px;
+    padding: 0;
+  }
+  .renew-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px 0 58px;
+    gap: 13px;
+  }
+  .renew-footer__bottom nav {
+    gap: 8px 17px;
+  }
+  .renew-backtop {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1020px) {
+  .renew-navrow {
+    width: calc(100% - 64px);
+  }
+  .renew-nav-list {
+    gap: 5px;
+  }
+  .renew-nav-list > li > a,
+  .renew-nav-trigger {
+    font-size: 14px;
+    padding-inline: 8px;
+  }
+  .renew-footer__main {
+    gap: 28px;
+    grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  }
+}

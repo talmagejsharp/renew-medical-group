@@ -1,0 +1,287 @@
+.rmg-contact-page,
+.rmg-home-contact {
+  color: #202b32;
+  font-family: inherit;
+}
+.rmg-contact-page *,
+.rmg-home-contact * {
+  box-sizing: border-box;
+}
+.rmg-contact-hero {
+  min-height: 375px;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 max(40px, calc((100% - 1200px) / 2)) 87px;
+  background:
+    linear-gradient(90deg, rgba(12, 36, 56, 0.8), rgba(12, 36, 56, 0.18)),
+    url("/images/stethoscope.jpg") center 48% / cover no-repeat;
+  color: #fff;
+}
+.rmg-contact-hero h1 {
+  margin: 0;
+  font-size: clamp(42px, 5vw, 62px);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  text-transform: capitalize;
+}
+.rmg-contact {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 70px 40px 90px;
+  display: grid;
+  grid-template-columns: minmax(260px, 402px) minmax(0, 696px);
+  gap: 8%;
+  align-items: start;
+}
+.rmg-contact-details {
+  padding: 8px 28px 32px 0;
+}
+.rmg-contact-details h2 {
+  font-size: 30px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  margin: 0 0 48px;
+  color: #183c58;
+}
+.rmg-detail {
+  margin: 0 0 28px;
+  padding-left: 28px;
+  position: relative;
+}
+.rmg-detail:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #26567b;
+  border-radius: 50%;
+}
+.rmg-detail h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #26343d;
+}
+.rmg-detail a {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #303a40;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.rmg-detail a:hover {
+  text-decoration: underline;
+  color: #26567b;
+}
+.rmg-social {
+  display: flex;
+  gap: 10px;
+  margin-left: -5px;
+}
+.rmg-social a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #cbd5db;
+  border-radius: 50%;
+  color: #26567b;
+  font-weight: 700;
+  font-size: 21px;
+}
+.rmg-form-card {
+  background: #fff;
+  padding: 45px 58px 50px;
+  box-shadow: 0 10px 36px rgba(24, 47, 63, 0.12);
+  border-radius: 3px;
+}
+.rmg-form-card > h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  color: #26567b;
+  margin: 0 0 32px;
+  font-weight: 600;
+}
+.rmg-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 22px;
+}
+.rmg-form label,
+.rmg-form legend {
+  font-size: 14px;
+  font-weight: 600;
+  color: #293b48;
+}
+.rmg-form label > span,
+.rmg-form legend span {
+  font-size: 12px;
+  font-weight: 400;
+  color: #677985;
+}
+.rmg-form input:not([type="radio"]),
+.rmg-form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid #d4dce1;
+  background: #fff;
+  border-radius: 2px;
+  padding: 13px 14px;
+  min-height: 48px;
+  font: 400 15px inherit;
+  color: #24313a;
+}
+.rmg-form textarea {
+  resize: vertical;
+  min-height: 135px;
+}
+.rmg-form input:focus,
+.rmg-form textarea:focus {
+  outline: 2px solid #5284a5;
+  outline-offset: 1px;
+}
+.rmg-name,
+.rmg-interest {
+  grid-column: 1/-1;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.rmg-name legend,
+.rmg-interest legend {
+  margin-bottom: 10px;
+  padding: 0;
+}
+.rmg-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.rmg-form .rmg-interest > label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 8px;
+  font-weight: 400;
+  font-size: 14px;
+  cursor: pointer;
+}
+.rmg-interest input {
+  accent-color: #26567b;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+}
+.rmg-message {
+  grid-column: 1/-1;
+}
+.rmg-form button {
+  width: 100%;
+  margin-top: 22px;
+  min-height: 56px;
+  border: 0;
+  border-radius: 2px;
+  background: #26567b;
+  color: white;
+  font: 600 15px inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.rmg-form button:hover {
+  background: #173d5d;
+}
+.rmg-form button:focus-visible,
+.rmg-social a:focus-visible {
+  outline: 3px solid #8eb9d3;
+  outline-offset: 3px;
+}
+.rmg-form-status {
+  min-height: 1.4em;
+  margin: 12px 0 0;
+  color: #9a4b16;
+  font-size: 14px;
+}
+@media (max-width: 850px) {
+  .rmg-contact {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: 30px;
+    padding: 55px 28px 70px;
+  }
+  .rmg-form-card {
+    padding: 36px 30px;
+  }
+}
+@media (max-width: 640px) {
+  .rmg-contact-hero {
+    min-height: 285px;
+    padding: 0 24px 42px;
+    background-position: 58% center;
+  }
+  .rmg-contact {
+    grid-template-columns: 1fr;
+    padding: 42px 20px 55px;
+    gap: 28px;
+  }
+  .rmg-contact-details {
+    padding: 0 8px;
+  }
+  .rmg-contact-details h2 {
+    font-size: 25px;
+    margin-bottom: 28px;
+  }
+  .rmg-form-card {
+    padding: 30px 22px;
+  }
+  .rmg-form-card > h2 {
+    font-size: 29px;
+  }
+  .rmg-form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .rmg-name,
+  .rmg-interest,
+  .rmg-message {
+    grid-column: auto;
+  }
+  .rmg-two {
+    gap: 10px;
+  }
+}
+.rmg-home-contact {
+  background:
+    linear-gradient(#26577dd9, #172634e8),
+    url("/images/investment-main-1.jpg") center/cover;
+}
+.rmg-home-contact .rmg-contact-details {
+  color: #fff;
+}
+.rmg-home-contact .rmg-contact-details h2,
+.rmg-home-contact .rmg-contact-details a:not(.button) {
+  color: inherit;
+}
+.rmg-home-contact .button {
+  background: white;
+  color: var(--blue);
+}
+.rmg-form-grid > * {
+  min-width: 0;
+}
+.rmg-form button {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+.rmg-form input,
+.rmg-form textarea {
+  font:
+    400 15px Poppins,
+    sans-serif;
+}
